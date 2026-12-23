@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://keyboard-test.tsonubin.com/sitemap.xml

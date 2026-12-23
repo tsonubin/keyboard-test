@@ -1,0 +1,11 @@
+{
+  "name": "keyboard-test",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "keyboard-test.tsonubin.com", "custom_domain": true }
+  ]
+}
